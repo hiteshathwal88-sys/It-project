@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/It-project/static/css/main.81a58a25.css",
+    "main.js": "/It-project/static/js/main.8236f9de.js",
+    "static/js/453.cb7f7902.chunk.js": "/It-project/static/js/453.cb7f7902.chunk.js",
+    "static/media/WhatsApp Image 2025-09-18 at 1.53.50 PM (1).jpeg": "/It-project/static/media/WhatsApp Image 2025-09-18 at 1.53.50 PM (1).0c5afe23175adc1240db.jpeg",
+    "static/media/WhatsApp Image 2025-09-18 at 1.53.50 PM.jpeg": "/It-project/static/media/WhatsApp Image 2025-09-18 at 1.53.50 PM.5d937aea084c9ca71686.jpeg",
+    "static/media/WhatsApp Image 2025-09-18 at 1.53.51 PM.jpeg": "/It-project/static/media/WhatsApp Image 2025-09-18 at 1.53.51 PM.05d47bf6ae967aae9356.jpeg",
+    "static/media/WhatsApp Image 2025-09-18 at 1.53.49 PM.jpeg": "/It-project/static/media/WhatsApp Image 2025-09-18 at 1.53.49 PM.4dcaa081725e561e1f13.jpeg",
+    "static/media/WhatsApp Image 2025-09-18 at 1.56.15 PM.jpeg": "/It-project/static/media/WhatsApp Image 2025-09-18 at 1.56.15 PM.632282aabe5e9d0b7f53.jpeg",
+    "index.html": "/It-project/index.html",
+    "main.81a58a25.css.map": "/It-project/static/css/main.81a58a25.css.map",
+    "main.8236f9de.js.map": "/It-project/static/js/main.8236f9de.js.map",
+    "453.cb7f7902.chunk.js.map": "/It-project/static/js/453.cb7f7902.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.81a58a25.css",
+    "static/js/main.8236f9de.js"
+  ]
+}
